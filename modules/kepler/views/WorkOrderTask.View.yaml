@@ -1,0 +1,337 @@
+space: sp_dm_solution_kepler
+externalId: WorkOrderTask
+version: {{kepler_solution_model_version}}
+name: Work Order Task
+properties:
+  actionTaken:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: actionTaken
+    name: actionTaken
+  actualFinish:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: actualFinish
+    name: actualFinish
+    description: The date and time the work was completed. The actual finish date
+      is set automatically when the task is set to the Work Done status. If needed,
+      the date may be adjusted manually, provided the task has not already been finished.
+  actualStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: actualStart
+    name: actualStart
+    description: The date and time the work was started. The actual start date is
+      set automatically when the task is set to the Work Started status. If needed,
+      the date may be adjusted manually.
+  aliases:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: aliases
+    name: aliases
+    description: Alternative names for the instance.
+  createdDate:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: createdDate
+    name: createdDate
+    description: The date and time when the work order or its fault report is entered.
+      At new entry, today's date is entered by default. If the work order is PM-generated,
+      the field shows the date and time of the generation.
+  description:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: description
+    name: description
+    description: The description of the instance.
+  earliestStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: earliestStart
+    name: earliestStart
+  endTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: endTime
+    name: endTime
+    description: The actual end time of an activity (or similar that extends this).
+  cause:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: cause
+    name: cause
+    description: A detailed description of why the work order was generated. Double-click
+      on the field to open up the editor if required.
+  errorSymptom:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: errorSymptom
+    name: errorSymptom
+    description: The code for the symptom. The code can be used to specify the symptoms
+      for the reported fault. The field is linked to Work Order and PM Basic Data
+      and only allows values entered there. Use the List of Values to find a suitable
+      value. The values are based on ISO14224
+  faultType:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: faultType
+    name: faultType
+    description: The identity of the fault type. The entered fault types will make
+      it easier to follow up and analyze the fault types. This field is linked to
+      Work Order and PM Basic Data and only allows values entered there. Values are
+      filtered down based on the entered Item Class. Use List of Values to select
+      a suitable value.
+  fixedStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: fixedStart
+    name: fixedStart
+  latestFinish:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: latestFinish
+    name: latestFinish
+  latestStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: latestStart
+    name: latestStart
+  longDescription:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: longDescription
+    name: longDescription
+  causeDetails:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: causeDetails
+    name: causeDetails
+    description: Long description of the problem
+  mainDiscipline:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: mainDiscipline
+    name: mainDiscipline
+    description: The primary skill or resource required to perform the operation,
+      for example, 'maintenance technician').
+  name:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: name
+    name: name
+    description: The name of the instance.
+  numberOfMainDiscipline:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: numberOfMainDiscipline
+    name: numberOfMainDiscipline
+    description: The number of resources required to perform the operation, for example,
+      the number of required maintenance technicians.
+  numberOfMainResource:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: numberOfMainResource
+    name: numberOfMainResource
+    description: The number of main resources allocated to perform the operation.
+  taskNo:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: taskNo
+    name: taskNo
+    description: A order number of the material requisitions. A unique number is assigned
+      at new entry by the system.
+  performedWork:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: performedWork
+    name: performedWork
+  personHours:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: personHours
+    name: personHours
+    description: The number of hours required to perform the maintenance operation.
+      The duration is calculated by dividing the personHours by the numberOfMainDiscipline.
+  phase:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: phase
+    name: phase
+    description: The code for the phase the operation belongs to. Each operation belongs
+      to a single phase, for example, 'Scaffolding'.
+  plannedFinish:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: plannedFinish
+    name: plannedFinish
+    description: The date/time when the work order is planned to be finished. This
+      could either be set manually or be the result from a scheduling engine where
+      resource and other constraints have been taken into account to set the planned
+      finish date.
+  plannedStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: plannedStart
+    name: plannedStart
+    description: The date/time when the work order is planned to be started. This
+      could either be set manually or be the result from a scheduling engine where
+      resource and other constraints have been taken into account to set the planned
+      start date.
+  reportedDate:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: reportedDate
+    name: reportedDate
+    description: Date that the that was reported
+  scheduledEndTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: scheduledEndTime
+    name: scheduledEndTime
+    description: The planned end time of an activity (or similar that extends this).
+  scheduledStartTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: scheduledStartTime
+    name: scheduledStartTime
+    description: The planned start time of an activity (or similar that extends this).
+  sequence:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: sequence
+    name: sequence
+    description: A number that shows the order in which the operations are performed.
+      Lower numbers mean they happen earlier, and 0 means it's the first operation.
+  sourceContext:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceContext
+    name: sourceContext
+    description: Context of the source id. For systems where the sourceId is globally
+      unique, the sourceContext is expected to not be set.
+  sourceCreatedTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceCreatedTime
+    name: sourceCreatedTime
+    description: The time the instance was created in the source system (if available).
+  sourceId:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceId
+    name: sourceId
+    description: The identifier in the source system.
+  sourceUpdatedTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceUpdatedTime
+    name: sourceUpdatedTime
+    description: The time the instance was last updated in the source system (if available).
+  startTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: startTime
+    name: startTime
+    description: The actual start time of an activity (or similar that extends this).
+  status:
+    container:
+      space: cdf_idm
+      externalId: CogniteOperation
+      type: container
+    containerPropertyIdentifier: status
+    name: status
+    description: The lifecycle status of the operation, for example, 'Partially complete'.
+      It's often derived from the UserStatus field in SAP.
+  # tagNumber:
+  #   container:
+  #     space: sp_dm_domain
+  #     externalId: WorkOrderTask
+  #     type: container
+  #   containerPropertyIdentifier: tagNumber
+  #   name: tagNumber
+  #   description: Tag number as provided by the source system.
+  tags:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: tags
+    name: tags
+    description: A list of tags for the instance. Max 1000.
+  taskSeq:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrderTask
+      type: container
+    containerPropertyIdentifier: taskSeq
+    name: taskSeq

@@ -1,0 +1,9 @@
+externalId: lc_surf
+name: SURF source model POC
+dataModels:
+  - externalId: SURF_source_model
+    space: sp_dm_surf_poc
+    version: v1
+dataModelingType: DATA_MODELING_ONLY
+instanceSpaces:
+  - sp_inst_surf_poc

@@ -1,0 +1,319 @@
+space: sp_dm_solution_kepler
+externalId: SBM_GPH_ECL
+version: {{kepler_solution_model_version}}
+name: SBM to GPH and ECL
+description: Maps SBM assets and IFS hierarchy to GPH process units, systems, subsystems and Equipment Class
+  Library classifications.
+properties:
+  asset:
+    name: Asset
+    description: Asset identifier or name
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: asset
+  assetType:
+    name: Asset Type (Header/Tag)
+    description: Asset classification as header or tag
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: assetType
+  parentHeader:
+    name: Parent Header
+    description: Parent header of the asset
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: parentHeader
+  parentTag:
+    name: Parent Tag
+    description: Parent tag of the asset
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: parentTag
+  ifsL2:
+    name: IFS_L2
+    description: IFS hierarchy level 2
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL2
+  ifsL2ObjectId:
+    name: Object_ID (IFS_L2)
+    description: IFS level 2 object identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL2ObjectId
+  ifsL3:
+    name: IFS_L3
+    description: IFS hierarchy level 3
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL3
+  ifsL3ObjectId:
+    name: Object_ID (IFS_L3)
+    description: IFS level 3 object identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL3ObjectId
+  ifsL4:
+    name: IFS_L4
+    description: IFS hierarchy level 4
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL4
+  ifsL4ObjectId:
+    name: Object_ID (IFS_L4)
+    description: IFS level 4 object identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL4ObjectId
+  ifsL5:
+    name: IFS_L5
+    description: IFS hierarchy level 5
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL5
+  ifsL5ObjectId:
+    name: Object_ID (IFS_L5)
+    description: IFS level 5 object identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsL5ObjectId
+  ifsPlus1Level:
+    name: IFS_+1 Level
+    description: Additional IFS hierarchy level
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsPlus1Level
+  ifsPlus1ObjectId:
+    name: Object_ID (IFS_+1 Level)
+    description: Additional IFS hierarchy level object identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsPlus1ObjectId
+  gphL1ProcessUnit:
+    name: GPH_L1Process Unit
+    description: GPH level 1 process unit
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: gphL1ProcessUnit
+  puTypeId:
+    name: PU_TYPE_ID
+    description: GPH process unit type identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: puTypeId
+  gphL2System:
+    name: GPH_L2System
+    description: GPH level 2 system
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: gphL2System
+  sysTypeId:
+    name: SYS_TYPE_ID
+    description: GPH system type identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: sysTypeId
+  gphL3Subsystem:
+    name: GPH_L3Subsystem
+    description: GPH level 3 subsystem
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: gphL3Subsystem
+  subTypeId:
+    name: SUB_TYPE_ID
+    description: GPH subsystem type identifier
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: subTypeId
+  mappingStatus2:
+    name: Mapping Status 2
+    description: Mapping status for the IFS to GPH classification
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: mappingStatus2
+  gphVersion:
+    name: GPH Version
+    description: Version of the GPH mapping
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: gphVersion
+  ifsParentClass:
+    name: IFS Parent Class
+    description: IFS parent class
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsParentClass
+  parentCode:
+    name: Parent Code
+    description: Code of the parent class
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: parentCode
+  ifsChildClass:
+    name: IFS Child Class
+    description: IFS child class
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: ifsChildClass
+  childCode:
+    name: Child Code
+    description: Code of the child class
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: childCode
+  eclClass:
+    name: ECL Class
+    description: Equipment Class Library class
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclClass
+  eclCode:
+    name: ECL Code
+    description: Equipment Class Library code
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclCode
+  eclAttributePicklistName:
+    name: ECL Attribute Picklist Name
+    description: ECL attribute picklist name
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclAttributePicklistName
+  eclAttCode:
+    name: ECL Att_Code
+    description: ECL attribute code
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclAttCode
+  eclAttributePicklistValueName:
+    name: ECL Attribute Picklist Value Name
+    description: ECL attribute picklist value name
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclAttributePicklistValueName
+  attPickCode:
+    name: AttPick_Code
+    description: Attribute picklist code
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: attPickCode
+  eclMappingStatus2:
+    name: Mapping Status 2
+    description: Mapping status for the IFS to ECL classification
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclMappingStatus2
+  eclVersion:
+    name: ECL Version
+    description: Version of the ECL mapping
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: eclVersion
+  assetDescription:
+    name: Asset Description
+    description: Description of the asset
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: assetDescription
+  assetCriticality:
+    name: Criticality
+    description: Criticality classification of the asset
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: assetCriticality
+  make:
+    name: Make
+    description: Asset manufacturer
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: make
+  model:
+    name: Model
+    description: Asset model
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: model
+  status:
+    name: Status
+    description: Status of the asset or mapping record
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_GPH_ECL
+      type: container
+    containerPropertyIdentifier: status

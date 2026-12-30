@@ -1,0 +1,70 @@
+space: {{ schemaSpace }}
+externalId: {{ org_prefix_cap }}ProcessIndustries
+name: {{ org_prefix_cap }} enterprise model
+description: {{ org_prefix_cap }} enterprise model
+version: {{ datamodelVersion }}
+views:
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}MaintenanceOrder
+  version: {{ datamodelVersion }}
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Operation
+  version: {{ datamodelVersion }}
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Notification
+  version: {{ datamodelVersion }}
+  type: view
+- space: cdf_cdm
+  externalId: CogniteSourceSystem
+  version: v1
+  type: view
+- space: cdf_cdm
+  externalId: CogniteSourceable
+  version: v1
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Asset
+  version: {{ datamodelVersion }}
+  type: view
+- space: cdf_cdm
+  externalId: CogniteAssetClass
+  version: v1
+  type: view
+- space: cdf_cdm
+  externalId: CogniteAssetType
+  version: v1
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Equipment
+  version: {{ datamodelVersion }}
+  type: view
+- space: cdf_cdm
+  externalId: CogniteEquipmentType
+  version: v1
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}File
+  version: {{ datamodelVersion }}
+  type: view
+- space: cdf_cdm
+  externalId: CogniteFileCategory
+  version: v1
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Activity
+  version: {{ datamodelVersion }}
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}TimeSeries
+  version: {{ datamodelVersion }}
+  type: view
+- space: cdf_cdm
+  externalId: CogniteUnit
+  version: v1
+  type: view
+- space: {{ schemaSpace }}
+  externalId: {{ org_prefix_cap }}Reportable
+  version: {{ datamodelVersion }}
+  type: view

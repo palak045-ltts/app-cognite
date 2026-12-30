@@ -1,0 +1,4 @@
+[module]
+title = "Workspace Common Resources"
+description = "Common spaces and datasets for your project"
+is_selected_by_default = false

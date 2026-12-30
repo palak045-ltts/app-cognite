@@ -1,0 +1,296 @@
+- space: sp_dm_surf_poc
+  externalId: AconexFile
+  implements:
+  - space: cdf_cdm
+    externalId: CogniteFile
+    version: v1
+    type: view
+  version: v1
+  properties:
+    aliases:
+      description: Alternative names for the node
+      container:
+        space: cdf_cdm
+        externalId: CogniteDescribable
+        type: container
+      containerPropertyIdentifier: aliases
+    assets:
+      name: Assets
+      description: A list of assets this file is related to.
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: assets
+      source:
+        space: cdf_cdm
+        externalId: CogniteAsset
+        version: v1
+        type: view
+    category:
+      name: Category
+      description: Specifies the detected category the file belongs to. It's a direct
+        relation to an instance of CogniteFileCategory.
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: category
+      source:
+        space: cdf_cdm
+        externalId: CogniteFileCategory
+        version: v1
+        type: view
+    description:
+      description: Description of the instance
+      container:
+        space: cdf_cdm
+        externalId: CogniteDescribable
+        type: container
+      containerPropertyIdentifier: description
+    directory:
+      name: Directory
+      description: Contains the path elements from the source (if the source system
+        has a file system hierarchy or similar.)
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: directory
+    equipment:
+      connectionType: multi_reverse_direct_relation
+      name: Equipment
+      description: An automatically updated list of equipment this file is related to.
+      source:
+        space: cdf_cdm
+        externalId: CogniteEquipment
+        version: v1
+        type: view
+      through:
+        source:
+          space: cdf_cdm
+          externalId: CogniteEquipment
+          version: v1
+          type: view
+        identifier: files
+    isUploaded:
+      name: Is uploaded
+      description: Specifies if the file content has been uploaded to Cognite Data Fusion
+        or not.
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: isUploaded
+    mimeType:
+      name: MIME type
+      description: The MIME type of the file.
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: mimeType
+    name:
+      container:
+        space: cdf_cdm
+        externalId: CogniteDescribable
+      containerPropertyIdentifier: name
+      name: Name
+      description: The name of the instance.
+    source:
+      description: Direct relation to a source system
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: source
+      source:
+        space: cdf_cdm
+        externalId: CogniteSourceSystem
+        version: v1
+        type: view
+    sourceContext:
+      description: Context of the source id. For systems where the sourceId is globally
+        unique, the sourceContext is expected to not be set.
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceContext
+    sourceCreatedTime:
+      description: When the instance was created in source system (if available)
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceCreatedTime
+    sourceCreatedUser:
+      description: User identifier from the source system on who created the source
+        data. This identifier is not guaranteed to match the user identifiers in CDF
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceCreatedUser
+    sourceId:
+      description: Identifier from the source system
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceId
+    sourceUpdatedTime:
+      description: When the instance was last updated in the source system (if available)
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceUpdatedTime
+    sourceUpdatedUser:
+      description: User identifier from the source system on who last updated the source
+        data. This identifier is not guaranteed to match the user identifiers in CDF
+      container:
+        space: cdf_cdm
+        externalId: CogniteSourceable
+        type: container
+      containerPropertyIdentifier: sourceUpdatedUser
+    tags:
+      description: Text based labels for generic use, limited to 1000
+      container:
+        space: cdf_cdm
+        externalId: CogniteDescribable
+        type: container
+      containerPropertyIdentifier: tags
+    uploadedTime:
+      name: Uploaded time
+      description: The time the file upload completed.
+      container:
+        space: cdf_cdm
+        externalId: CogniteFile
+        type: container
+      containerPropertyIdentifier: uploadedTime
+    AlternativeDocNumber:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: AlternativeDocNumber
+    Area:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Area
+    ContractNumber:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: ContractNumber
+    ContractorCompany:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: ContractorCompany
+    DateModified:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DateModified
+    Discipline:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Discipline
+    DocumentNumber:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DocumentNumber
+    DocumentStatus:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DocumentStatus
+    DocumentTypeGroup:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DocumentTypeGroup
+    DocumentType:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DocumentType
+    Facility:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Facility
+    FileSize:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: FileSize
+    FileType:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: FileType
+    Filename:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Filename
+    LegacyDiscipline:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: LegacyDiscipline
+    LegacyDocumentType:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: LegacyDocumentType
+    LegacySubtype:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: LegacySubtype
+    MpiClassification:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: MpiClassification
+    OimsClassification:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: OimsClassification
+    Phase:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Phase
+    Revision:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Revision
+    RevisionDate:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: RevisionDate
+    System:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: System
+    Title:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: Title
+    DocumentId:
+      container:
+        space: sp_dm_surf_poc
+        externalId: AconexFile
+      containerPropertyIdentifier: DocumentId

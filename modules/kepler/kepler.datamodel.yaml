@@ -1,0 +1,19 @@
+space: sp_dm_solution_kepler
+externalId: kepler_solution_model
+version: {{kepler_solution_model_version}}
+name: kepler_solution_model
+description: Solution model for sharing data with XOM's Kepler plaform
+views:
+  - space: sp_dm_solution_kepler
+    externalId: WorkOrder
+    version: {{kepler_solution_model_version}}
+    type: view
+  - space: sp_dm_solution_kepler
+    externalId: WorkOrderTask
+    version: {{kepler_solution_model_version}}
+    type: view
+  - space: sp_dm_solution_kepler
+    externalId: SBM_GPH_ECL
+    version: {{kepler_solution_model_version}}
+    type: view
+    

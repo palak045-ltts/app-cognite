@@ -1,0 +1,3 @@
+space: '{{ functionSpace }}'
+name: '{{ org_prefix_cap }} Functions Space'
+description: This space contains function instances for {{ org_prefix_cap }}

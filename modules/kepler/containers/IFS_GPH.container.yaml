@@ -1,0 +1,218 @@
+space: sp_dm_solution_kepler
+externalId: IFS_GPH
+name: IFS_GPH
+description: Stores fields associated with mapping IFS Process Hierarchy to Global
+  Process Hierarchy
+usedFor: node
+properties:
+  GPH_Group_ID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Used to enumerate the various groups of One to Many or Many to One
+      mappings
+    name: Duplicate Group ID
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: 'Name of the Level 2 Functional Level '
+    name: IFS Level 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L2_ObjID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code for the Level 2 Functional Level
+    name: IFS Level 2 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L3:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: 'Name of the Level 3 Functional Level '
+    name: IFS Level 3
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L3_ObjID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code for the Level 3 Functional Level
+    name: IFS Level 3 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L4:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: 'Name of the Level 4 Functional Level '
+    name: IFS Level 4
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L4_ObjID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code for the Level 4 Functional Level
+    name: IFS Level 4 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L5:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: 'Name of the Level 5 Functional Level '
+    name: IFS Level 5
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_L5_ObjID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code for the Level 5 Functional Level
+    name: IFS Level 5 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_ExtraLevel:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: 'Name of the Level 6 Functional Level '
+    name: IFS Level +1
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  IFS_ExtraLevel_ObjID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code for the Level 6 Functional Level
+    name: IFS Level +1 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  L1_Desc:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Process Unit Name (GPH Level 1)
+    name: Process Unit (GPH_L1)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  PU_Type_ID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Process Unit Code in GPH
+    name: Process Unit (GPH_ID)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  L2_Desc:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: System Name (GPH Level 2)
+    name: System (GPH_L2)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  SYS_Type_ID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: System Code in GPH
+    name: System (GPH_ID)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  L3_Desc:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Sub-System Name (GPH Level 3)
+    name: Sub-System (GPH_L3)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Sub_Type_ID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Sub-System Code
+    name: Sub-System (GPH_ID)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  GPH_MappingStatus1:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Declares whether there is a mapping or not
+    name: Mapping Status 1
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  GPH_MappingStatus2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Type of mapping <Source to XOM ECL>
+    name: Mapping Status 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  GPH_MappingStatus3:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Type of mapping <XOM ECL to Source>
+    name: Mapping Status 3
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  GPH_Version:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Version of XOM ECL used in the mapping
+    name: GPH Version
+    type:
+      type: text
+      list: false
+      collation: ucs_basic

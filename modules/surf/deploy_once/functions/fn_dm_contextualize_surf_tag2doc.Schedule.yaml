@@ -1,0 +1,59 @@
+- functionExternalId: fn_dm_ctx_catch_new_files
+  name: surf - unity - tag2doc - catch_new
+  authentication:
+    clientId: "{{cicd_clientId}}"
+    clientSecret: "{{cicd_clientSecret}}"
+  cronExpression: 0 0 * * *
+  data:
+    db_name: CDF:CONTEXTUALIZATION_SURF
+    table_name: UNITY-GY-TAG2DOC
+    file_space: sp_inst_unity_surf_poc
+    file_filter:
+      and:
+        - equals:
+            property: ["cdf_cdm", "CogniteFile/v1", "isUploaded"]
+            value: True
+        - equals:
+            property: ["cdf_cdm", "CogniteFile/v1", "mimeType"]
+            value: application/pdf
+
+- functionExternalId: fn_dm_ctx_create_jobs
+  name: surf - unity - tag2doc - create_jobs
+  authentication:
+    clientId: "{{cicd_clientId}}"
+    clientSecret: "{{cicd_clientSecret}}"
+  cronExpression: "* * * * *"
+  data:
+    db_name: CDF:CONTEXTUALIZATION_SURF
+    table_name: UNITY-GY-TAG2DOC
+    entity_fields: [aliases]
+    entity_filter:
+      matchAll: {}
+    entity_space: sp_inst_unity_surf_poc
+    entity_type: [sp_dm_surf_poc, GphCairsAsset, v1]
+    file_space: sp_inst_unity_surf_poc
+    max_jobs: 0
+
+- functionExternalId: fn_dm_ctx_track_jobs
+  name: surf - unity - tag2doc - track_jobs
+  authentication:
+    clientId: "{{cicd_clientId}}"
+    clientSecret: "{{cicd_clientSecret}}"
+  cronExpression: "* * * * *"
+  data:
+    db_name: CDF:CONTEXTUALIZATION_SURF
+    table_name: UNITY-GY-TAG2DOC
+    annotation_space: sp_inst_unity_surf_poc
+    annotation_type: [cdf_cdm, diagrams.AssetLink]
+
+- functionExternalId: fn_dm_ctx_update_timeseries
+  name: surf - unity - tag2doc - update_timeseries
+  authentication:
+    clientId: "{{cicd_clientId}}"
+    clientSecret: "{{cicd_clientSecret}}"
+  cronExpression: "* * * * *"
+  data:
+    db_name: CDF:CONTEXTUALIZATION_SURF
+    table_name: UNITY-GY-TAG2DOC
+    timeseries_name: surf-unity-tag2doc
+    timeseries_space: sp_inst_unity_surf_poc

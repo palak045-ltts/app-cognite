@@ -1,0 +1,298 @@
+timestamp: '2026-09-09T19:06:02+00:00'
+duration: 2.02
+organizationDir: C:/Repos/sandbox-ltts-quickstart
+buildDir: build.feuyg91l.tmp
+cdfProject: sandbox-ltts-dev
+configHash: null
+modulesSummary:
+  processed: 17
+  succeeded: 0
+  failed: 17
+insightsSummary:
+  ConsistencyError: 129
+  FileReadError: 123
+moduleLineage:
+- moduleId: modules/workspace/models/cdf_process_industry_extension
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\workspace\models\cdf_process_industry_extension
+  moduleHash: ae992c6b
+  insightsSummary:
+    ConsistencyError: 19
+    FileReadError: 19
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/workspace/industrial_tools/cdf_search
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\workspace\industrial_tools\cdf_search
+  moduleHash: a06aa2ea
+  insightsSummary:
+    ConsistencyError: 1
+    FileReadError: 1
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/workspace/contextualization/cdf_file_annotation
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\workspace\contextualization\cdf_file_annotation
+  moduleHash: e5f14fe6
+  insightsSummary:
+    ConsistencyError: 14
+    FileReadError: 14
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/workspace/cdf_ingestion
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\workspace\cdf_ingestion
+  moduleHash: 918d556b
+  insightsSummary:
+    ConsistencyError: 3
+    FileReadError: 3
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/workspace/cdf_common
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\workspace\cdf_common
+  moduleHash: 9df605f6
+  insightsSummary:
+    ConsistencyError: 6
+    FileReadError: 4
+  variables: []
+  resourceLineage:
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\workspace\cdf_common\data_modeling\functions.Space.yaml
+    sourceHash: 7b55ad6e
+    type:
+      resource_folder: data_modeling
+      kind: Space
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_modeling\1-functions-{{_functionSpace_}}.Space.yaml
+    identifier:
+      space: '{{ functionSpace }}'
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\workspace\cdf_common\data_modeling\instance.Space.yaml
+    sourceHash: 8bade61e
+    type:
+      resource_folder: data_modeling
+      kind: Space
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_modeling\2-instance-{{_instanceSpace_}}.Space.yaml
+    identifier:
+      space: '{{ instanceSpace }}'
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/sourcesystem/cdf_sharepoint
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\sourcesystem\cdf_sharepoint
+  moduleHash: 3219302d
+  insightsSummary:
+    ConsistencyError: 3
+    FileReadError: 3
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/sourcesystem/cdf_sap_events
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\sourcesystem\cdf_sap_events
+  moduleHash: 422b70fb
+  insightsSummary:
+    ConsistencyError: 7
+    FileReadError: 7
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/sourcesystem/cdf_sap_assets
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\sourcesystem\cdf_sap_assets
+  moduleHash: ae055fdd
+  insightsSummary:
+    ConsistencyError: 4
+    FileReadError: 4
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/sourcesystem/cdf_pi
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\sourcesystem\cdf_pi
+  moduleHash: b4559f51
+  insightsSummary:
+    ConsistencyError: 4
+    FileReadError: 3
+  variables: []
+  resourceLineage:
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\sourcesystem\cdf_pi\extraction_pipelines\extractor.Config.yaml
+    sourceHash: 9daee4be
+    type:
+      resource_folder: extraction_pipelines
+      kind: Config
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\extraction_pipelines\1-extractor-{{_sourceId_}}_extractors.Config.yaml
+    identifier:
+      externalId: '{{ sourceId }}_extractors'
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/rpt_quality
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality
+  moduleHash: a5ad6a4c
+  insightsSummary:
+    ConsistencyError: 4
+    FileReadError: 3
+  variables: []
+  resourceLineage:
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\data_sets\ds_quality_reports.DataSet.yaml
+    sourceHash: 21969b5e
+    type:
+      resource_folder: data_sets
+      kind: DataSet
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_sets\1-ds_quality_reports-ds_quality_reports.DataSet.yaml
+    identifier:
+      externalId: ds_quality_reports
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\raw\quality_reports.DataBase.yaml
+    sourceHash: 68d9158d
+    type:
+      resource_folder: raw
+      kind: Database
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\raw\1-quality_reports-db_quality_reports.Database.yaml
+    identifier:
+      name: db_quality_reports
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\raw\raw.Table.yaml
+    sourceHash: 2f48b140
+    type:
+      resource_folder: raw
+      kind: Table
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\raw\1-raw-db_quality_reports.tbl_contextualization_rate_report.Table.yaml
+    identifier:
+      name: tbl_contextualization_rate_report
+      dbName: db_quality_reports
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_files_annotationrate.Transformation.yaml
+    sourceHash: 236a494a
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\1-tr_report_files_annotationrate-tr_report_files_annotationrate.Transformation.yaml
+    identifier:
+      externalId: tr_report_files_annotationrate
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_files_assets_not_in_baseline.Transformation.yaml
+    sourceHash: edf3691c
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\2-tr_report_files_assets_not_in_baseline-tr_report_files_assets_not_in_baseline.Transformation.yaml
+    identifier:
+      externalId: tr_report_files_assets_not_in_baseline
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_files_files_not_in_baseline.Transformation.yaml
+    sourceHash: e3d244fc
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\3-tr_report_files_files_not_in_baseline-tr_report_files_files_not_in_baseline.Transformation.yaml
+    identifier:
+      externalId: tr_report_files_files_not_in_baseline
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_files_linkrate.Transformation.yaml
+    sourceHash: '20304350'
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\4-tr_report_files_linkrate-tr_report_files_linkrate.Transformation.yaml
+    identifier:
+      externalId: tr_report_files_linkrate
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_sap_maintenanceorders_ref_linkrate.Transformation.yaml
+    sourceHash: 698c704c
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\5-tr_report_sap_maintenanceorders_ref_linkrate-tr_report_sap_maintenanceorders_linkrate.Transformation.yaml
+    identifier:
+      externalId: tr_report_sap_maintenanceorders_linkrate
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\transformations\tr_report_sap_operations_linkrate.Transformation.yaml
+    sourceHash: 89c0aa8c
+    type:
+      resource_folder: transformations
+      kind: Transformation
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\transformations\6-tr_report_sap_operations_linkrate-tr_report_sap_operations_linkrate.Transformation.yaml
+    identifier:
+      externalId: tr_report_sap_operations_linkrate
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\rpt_quality\workflows\wf_contextualization_rate.Workflow.yaml
+    sourceHash: ccf392aa
+    type:
+      resource_folder: workflows
+      kind: Workflow
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\workflows\1-wf_contextualization_rate-qs_contextualization_rate.Workflow.yaml
+    identifier:
+      externalId: qs_contextualization_rate
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/open_industrial_data_sync
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\open_industrial_data_sync
+  moduleHash: 0a98a833
+  insightsSummary:
+    ConsistencyError: 6
+    FileReadError: 6
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/models/cdf_process_industry_extension
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\models\cdf_process_industry_extension
+  moduleHash: 1330e223
+  insightsSummary:
+    ConsistencyError: 20
+    FileReadError: 20
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/industrial_tools/cdf_search
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\industrial_tools\cdf_search
+  moduleHash: 9f5d9b2a
+  insightsSummary:
+    ConsistencyError: 1
+    FileReadError: 1
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/contextualization/cdf_file_annotation
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\contextualization\cdf_file_annotation
+  moduleHash: 795172b3
+  insightsSummary:
+    ConsistencyError: 22
+    FileReadError: 22
+  variables: []
+  resourceLineage:
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\contextualization\cdf_file_annotation\data_modeling\hdm.node.yaml
+    sourceHash: 98144be6
+    type:
+      resource_folder: data_modeling
+      kind: Node
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_modeling\1-hdm-SolutionTagsInstanceSpace.file_annotations_solution_tag.Node.yaml
+    identifier:
+      instanceType: node
+      space: SolutionTagsInstanceSpace
+      externalId: file_annotations_solution_tag
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/contextualization/cdf_connection_sql
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\contextualization\cdf_connection_sql
+  moduleHash: 0ea63a3e
+  insightsSummary:
+    ConsistencyError: 5
+    FileReadError: 5
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/cdf_ingestion
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\cdf_ingestion
+  moduleHash: 79049bc2
+  insightsSummary:
+    ConsistencyError: 5
+    FileReadError: 5
+  variables: []
+  resourceLineage: []
+  status: 'FAILED: ConsistencyError'
+- moduleId: modules/quickstart/cdf_common
+  modulePath: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\cdf_common
+  moduleHash: 72a3b6d7
+  insightsSummary:
+    ConsistencyError: 5
+    FileReadError: 3
+  variables: []
+  resourceLineage:
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\cdf_common\data_modeling\demo.Space.yaml
+    sourceHash: 5af0c055
+    type:
+      resource_folder: data_modeling
+      kind: Space
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_modeling\3-demo-{{_instanceSpace_}}.Space.yaml
+    identifier:
+      space: '{{ instanceSpace }}'
+  - sourceFile: C:\Repos\sandbox-ltts-quickstart\modules\quickstart\cdf_common\data_modeling\functions.Space.yaml
+    sourceHash: 9fba1bff
+    type:
+      resource_folder: data_modeling
+      kind: Space
+    builtFile: C:\Repos\sandbox-ltts-quickstart\build.feuyg91l.tmp\data_modeling\4-functions-{{_functionSpace_}}.Space.yaml
+    identifier:
+      space: '{{ functionSpace }}'
+  status: 'FAILED: ConsistencyError'

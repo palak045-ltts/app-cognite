@@ -1,0 +1,4 @@
+[module]
+title = "Workspace Process Industry Extension Model"
+description = "Extension of the Cognite Process Industry Model for your organization"
+is_selected_by_default = false

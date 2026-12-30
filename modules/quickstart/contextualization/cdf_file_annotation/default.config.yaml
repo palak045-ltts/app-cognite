@@ -1,0 +1,51 @@
+# used in /data_sets, /data_models, /functions, /extraction_pipelines, and /workflows
+annotationDatasetExternalId: qs_file_annotation
+
+# used in /data_models and /extraction_pipelines
+annotationStateExternalId: FileAnnotationState
+annotationStateSchemaSpace: sp_hdm #NOTE: stands for space helper data model
+annotationStateVersion: v1.0.0
+patternModeInstanceSpace: sp_dat_pattern_mode_results
+patternDetectSink: pattern_detection_sink_node
+fileSchemaSpace: <insert>
+fileInstanceSpace: <insert>
+fileExternalId: <insert>
+fileVersion: <insert>
+
+# used in /raw and /extraction_pipelines
+rawDb: db_file_annotation
+rawTableDocTag: annotation_documents_tags
+rawTableDocDoc: annotation_documents_docs
+rawTableDocPattern: annotation_documents_patterns
+rawTableCache: annotation_entities_cache
+rawManualPatternsCatalog: manual_patterns_catalog
+rawTablePromoteCache: annotation_tags_cache
+
+# used in /extraction_pipelines
+extractionPipelineExternalId: qs_ep_file_annotation
+targetEntitySchemaSpace: <insert>
+targetEntityInstanceSpace: <insert>
+targetEntityExternalId: <insert>
+targetEntityVersion: <insert>
+
+# used in /functions
+functionClientId: ${IDP_CLIENT_ID}
+functionClientSecret: ${IDP_CLIENT_SECRET}
+functionSpace: <insert> # space where function code files are stored
+
+# function external IDs (folder names must match these)
+prepareFunctionExternalId: qs_fn_file_annotation_prepare
+prepareFunctionVersion: v1.0.0
+launchFunctionExternalId: qs_fn_file_annotation_launch
+launchFunctionVersion: v1.0.0
+finalizeFunctionExternalId: qs_fn_file_annotation_finalize
+finalizeFunctionVersion: v1.0.0
+promoteFunctionExternalId: qs_fn_file_annotation_promote
+promoteFunctionVersion: v1.0.0
+
+# used in /workflows (single v1 version runs: prepare → launch → finalize → promote)
+workflowExternalId: qs_file_annotation
+workflowSchedule: "3-59/15 * * * *" # NOTE: runs every 15 minutes with a 3 minute offset
+
+# used in /auth
+groupSourceId: <insert> # source ID from Azure AD for the corresponding groups

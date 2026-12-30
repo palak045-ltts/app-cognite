@@ -1,0 +1,12 @@
+[module]
+title = "Source System Template"
+description = "Template for adding a new source system - copy and customize for your data source"
+is_selected_by_default = false
+
+# Instructions:
+# 1. Copy this _template folder and rename it to your source system name (e.g., cdf_sap, cdf_pi)
+# 2. Update this module.toml with your source system details
+# 3. Add your raw data tables to the raw/ folder
+# 4. Add your extraction pipeline configurations to extraction_pipelines/
+# 5. Add your transformation SQL and YAML files to transformations/population/
+# 6. Update config.dev.yaml with variables for your source system

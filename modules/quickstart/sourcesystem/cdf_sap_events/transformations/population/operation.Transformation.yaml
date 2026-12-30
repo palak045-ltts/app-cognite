@@ -1,0 +1,15 @@
+externalId: {{ operationTransformationExternalId }}
+dataSetExternalId: {{ dataset }}
+name: Operation Transformations for {{ sourceName }}
+destination:
+  type: instances
+  dataModel:
+    space: {{ schemaSpace }}
+    externalId: {{ org_prefix_cap }}ProcessIndustries
+    destinationType: {{ org_prefix_cap }}Operation
+    version: {{ datamodelVersion }}
+  instanceSpace: {{ instanceSpace }}
+ignoreNullFields: true
+isPublic: true
+conflictMode: upsert
+

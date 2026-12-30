@@ -1,0 +1,14 @@
+- externalId: {{ functionExternalId }}
+  name: "Open Industrial Data Sync"
+  description: "Synchronizes time series data from Open Industrial Data (publicdata) to simulate real-time data"
+  owner: "Data Engineering"
+  functionPath: handler.py
+  space: {{ functionSpace }}
+  secrets:
+    oid-secret: "{{openIdClientSecret}}"
+  envVars:
+    EXTRACTION_PIPELINE_EXTERNAL_ID: "{{ extractionPipelineExternalId }}"
+  cpu: 0.25
+  memory: 1.0
+  metadata:
+    version: "v1.0.0"

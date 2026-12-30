@@ -1,0 +1,4 @@
+[module]
+title = "Workspace Location Filter"
+description = "Location filter for Industrial Tools search - configure before use"
+is_selected_by_default = false

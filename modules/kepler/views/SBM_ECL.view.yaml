@@ -1,0 +1,201 @@
+space: sp_dm_solution_kepler
+externalId: SBM_ECL
+version: {{kepler_solution_model_version}}
+name: SBM to XOM ECL
+description: Maps SBM's Equipment Classes to XOM's Equipment Class Library
+properties:
+  Att_Code:
+    name: Attribute Code
+    description: An automatically updated list of assets with this asset as their
+      parent.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Att_Code
+  Att_Pick_Code:
+    name: Attribute Picklist Code
+    description: An automatically updated list of activities related to the asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Att_Pick_Code
+  Attribute_Picklist:
+    name: Attribute Picklist
+    description: An automatically updated list of files related to the asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Attribute_Picklist
+  Atttribute_Picklist_Value_Name:
+    name: Attribute Picklist Value Name
+    description: An automatically updated list of equipment related to the asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Atttribute_Picklist_Value_Name
+  Child:
+    name: Child
+    description: Alternative names for the node
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Child
+  Child_Code:
+    name: Child Code
+    description: Identifier from the source system
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Child_Code
+  ECL_Group_ID:
+    name: Duplicate Group ID
+    description: Name of the instance
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_Group_ID
+  ECL_L1:
+    name: ECL Level 1
+    description: Context of the source id. For systems where the sourceId is globally
+      unique, the sourceContext is expected to not be set.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L1
+  ECL_L1_Code:
+    name: ECL Level 1 Code
+    description: Direct relation to a source system
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L1_Code
+  ECL_L2:
+    name: ECL Level 2
+    description: When the instance was created in source system (if available)
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L2
+  ECL_L2_Code:
+    name: ECL Level 2 Code
+    description: When the instance was last updated in the source system (if available)
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L2_Code
+  ECL_L3:
+    name: ECL Level 3
+    description: The parent of the asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L3
+  ECL_L3_Code:
+    name: ECL Level 3 Code
+    description: An automatically updated reference to the top-level asset of the
+      hierarchy.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L3_Code
+  ECL_L4:
+    name: ECL Level 4
+    description: An automatically updated ordered list of this asset's ancestors,
+      starting with the root asset. Enables subtree filtering to find all assets under
+      a parent.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L4
+  ECL_L4_Code:
+    name: ECL Level 4 Code
+    description: The last time the path was updated for this asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L4_Code
+  ECL_L5:
+    name: ECL Level 5
+    description: Specifies the class of the asset. It's a direct relation to CogniteAssetClass.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L5
+  ECL_L5_Code:
+    name: ECL Level 5 Code
+    description: Specifies the type of the asset. It's a direct relation to CogniteAssetType.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_L5_Code
+  ECL_MappingStatus1:
+    name: Mapping Status 1
+    description: An automatically updated list of time series related to the asset.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_MappingStatus1
+  ECL_MappingStatus2:
+    name: Mapping Status 2
+    description: The geographical area within the plant where the tag is located
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_MappingStatus2
+  ECL_MappingStatus3:
+    name: Mapping Status 3
+    description: The company responsible for the design of the tag.
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_MappingStatus3
+  ECL_Version:
+    name: ECL Version
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: ECL_Version
+  Parent:
+    name: Parent
+    description: Description of the instance
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Parent
+  Parent_Code:
+    name: Parent Code
+    description: Text based labels for generic use, limited to 1000
+    container:
+      space: sp_dm_solution_kepler
+      externalId: SBM_ECL
+      type: container
+    containerPropertyIdentifier: Parent_Code
+  name:
+    name: Name
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: name

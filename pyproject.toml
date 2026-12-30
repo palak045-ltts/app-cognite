@@ -1,0 +1,17 @@
+[build-system]
+requires = [ "poetry-core",]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [ "ipykernel (>=7.3.0,<8.0.0)",]
+
+[tool.poetry]
+name = "sandbox-ltts-quickstart"
+version = "0.1.0"
+description = ""
+authors = [ "Thomas Molbach <thomas.molbach_cognitedata.com#EXT#@cogniteusasandbox.onmicrosoft.com>",]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14"
+cognite-toolkit = "^0.8.199"

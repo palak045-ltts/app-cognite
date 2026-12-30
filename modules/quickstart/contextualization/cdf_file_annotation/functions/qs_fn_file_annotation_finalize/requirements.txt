@@ -1,0 +1,7 @@
+# Direct deps only for fast `cdf build` pip dry-run (10s toolkit cap).
+# PyYAML 6.0.3+ has wheels for newer Python; earlier versions can exceed the cap.
+# pydantic is a direct import (ConfigService.py) so must be listed explicitly.
+cognite-sdk==7.76.0
+python-dotenv==1.1.0
+PyYAML==6.0.3
+pydantic==2.11.4

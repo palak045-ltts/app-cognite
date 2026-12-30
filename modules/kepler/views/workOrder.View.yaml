@@ -1,0 +1,242 @@
+space: sp_dm_solution_kepler
+externalId: WorkOrder
+version: {{kepler_solution_model_version}}
+name: Work Order
+properties:
+  actualStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: actualStart
+    name: actualStart
+    description: The date and time the work was started. The actual start date is
+      set automatically when the task is set to the Work Started status. If needed,
+      the date may be adjusted manually.
+  aliases:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: aliases
+    name: aliases
+    description: Alternative names for the instance.
+  creationDate:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: creationDate
+    name: creationDate
+    description: The date and time when the work order or its fault report is entered.
+      At new entry, today's date is entered by default. If the work order is PM-generated,
+      the field shows the date and time of the generation.
+  description:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: description
+    name: description
+    description: The description of the instance.
+  earliestStartDate:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: earliestStartDate
+    name: earliestStartDate
+    description: The earliest time the work order is to be started.
+  endTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: endTime
+    name: endTime
+    description: The actual end time of an activity (or similar that extends this).
+  symptom:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: symptom
+    name: symptom
+    description: The code for the symptom. The code can be used to specify the symptoms
+      for the reported fault. The field is linked to Work Order and PM Basic Data
+      and only allows values entered there. Use the List of Values to find a suitable
+      value. The values are based on ISO14224
+  directive:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: directive
+    name: directive
+    description: A detailed description of the fault.
+  maintOrg:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: maintOrg
+    name: maintOrg
+  name:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: name
+    name: name
+    description: The name of the instance.
+  priority:
+    container:
+      space: cdf_idm
+      externalId: CogniteMaintenanceOrder
+      type: container
+    containerPropertyIdentifier: priority
+    name: priority
+    description: A number that shows how important this maintenance order is. Lower
+      numbers mean it's more important, and 0 means it's the most important.
+  priorityDescription:
+    container:
+      space: cdf_idm
+      externalId: CogniteMaintenanceOrder
+      type: container
+    containerPropertyIdentifier: priorityDescription
+    name: priorityDescription
+    description: Describes the priority of the maintenance order.
+  reportedBy:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: reportedBy
+    name: reportedBy
+    description: The identity of the person who registered the task. At creation of
+      a task, the identity of the person who is connected to the logged in user is
+      defaulted in this field. Use the List of Values to select another person, if
+      needed.
+  latestFinish:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: latestFinish
+    name: latestFinish
+    description: The date/time when the work order is required to be finished.
+  lateStart:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: lateStart
+    name: lateStart
+  sbmPriority:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: sbmPriority
+    name: sbmPriority
+    description: The degree of priority you want to assign to the work order. This
+      field is linked to the Work Order and PM Basic Data/Priorities tab and only
+      allows values entered there. At new entry, use the List of Values to select
+      a suitable value.
+  scheduledEndTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: scheduledEndTime
+    name: scheduledEndTime
+    description: The planned end time of an activity (or similar that extends this).
+  scheduledStartTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: scheduledStartTime
+    name: scheduledStartTime
+    description: The planned start time of an activity (or similar that extends this).
+  sourceCreatedTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceCreatedTime
+    name: sourceCreatedTime
+    description: The time the instance was created in the source system (if available).
+  sourceUpdatedTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSourceable
+      type: container
+    containerPropertyIdentifier: sourceUpdatedTime
+    name: sourceUpdatedTime
+    description: The time the instance was last updated in the source system (if available).
+  startTime:
+    container:
+      space: cdf_cdm
+      externalId: CogniteSchedulable
+      type: container
+    containerPropertyIdentifier: startTime
+    name: startTime
+    description: The actual start time of an activity (or similar that extends this).
+  status:
+    container:
+      space: cdf_idm
+      externalId: CogniteMaintenanceOrder
+      type: container
+    containerPropertyIdentifier: status
+    name: status
+    description: The lifecycle status of the maintenance order, for example, 'Partially
+      complete'. It's often derived from the 'SystemStatus' field in SAP.
+  stdJobIds:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: stdJobIds
+    name: stdJobIds
+  tagNumber:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: tagNumber
+    name: tagNumber
+    description: The object for which the work order is intended. This field is linked
+      to IFS/Equipment and only allows values entered there. At new entry, use the
+      List of Values to find a suitable value. If it is a PM-generated work order,
+      the value comes from the PM generation. If you want to find an object that belongs
+      to another site, use the List of Values in the Site field to select another
+      site. Then use the List of Values in the Object ID field to select an object
+      and object site
+  tags:
+    container:
+      space: cdf_cdm
+      externalId: CogniteDescribable
+      type: container
+    containerPropertyIdentifier: tags
+    name: tags
+    description: A list of tags for the instance. Max 1000.
+  type:
+    container:
+      space: cdf_idm
+      externalId: CogniteMaintenanceOrder
+      type: container
+    containerPropertyIdentifier: type
+    name: type
+    description: The code for the type of maintenance order, for example, 'PM01' for
+      'Corrective maintenance'.
+  workType:
+    container:
+      space: sp_dm_domain
+      externalId: WorkOrder
+      type: container
+    containerPropertyIdentifier: workType
+    name: workType
+    description: The work type that is connected to the work order. This field is
+      linked to the PCM Definitions General Data window and only allows values entered
+      there. Use the List of Values to select a suitable value.

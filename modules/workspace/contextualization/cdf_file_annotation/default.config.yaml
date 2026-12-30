@@ -1,0 +1,55 @@
+# Workspace File Annotation Configuration
+# NOTE: Function code directories need to be created/copied from quickstart and renamed to match the function external IDs below
+
+# used in /data_sets, /data_models, /functions, /extraction_pipelines, and /workflows
+annotationDatasetExternalId: {{ annotationDatasetExternalId }}
+
+# used in /data_models and /extraction_pipelines
+annotationStateExternalId: {{ annotationStateExternalId }}
+annotationStateSchemaSpace: {{ annotationStateSchemaSpace }}
+annotationStateVersion: {{ annotationStateVersion }}
+patternModeInstanceSpace: {{ patternModeInstanceSpace }}
+patternDetectSink: {{ patternDetectSink }}
+fileSchemaSpace: {{ fileSchemaSpace }}
+fileInstanceSpace: {{ fileInstanceSpace }}
+fileExternalId: {{ fileExternalId }}
+fileVersion: {{ fileVersion }}
+
+# used in /raw and /extraction_pipelines
+rawDb: {{ rawDb }}
+rawTableDocTag: {{ rawTableDocTag }}
+rawTableDocDoc: {{ rawTableDocDoc }}
+rawTableDocPattern: {{ rawTableDocPattern }}
+rawTableCache: {{ rawTableCache }}
+rawManualPatternsCatalog: {{ rawManualPatternsCatalog }}
+rawTablePromoteCache: {{ rawTablePromoteCache }}
+
+# used in /extraction_pipelines
+extractionPipelineExternalId: {{ extractionPipelineExternalId }}
+targetEntitySchemaSpace: {{ targetEntitySchemaSpace }}
+targetEntityInstanceSpace: {{ targetEntityInstanceSpace }}
+targetEntityExternalId: {{ targetEntityExternalId }}
+targetEntityVersion: {{ targetEntityVersion }}
+
+# used in /functions
+functionClientId: {{ functionClientId }}
+functionClientSecret: {{ functionClientSecret }}
+functionSpace: {{ functionSpace }}
+
+# function external IDs (folder names must match these)
+# NOTE: Copy function directories from quickstart and rename them to match these external IDs
+prepareFunctionExternalId: {{ prepareFunctionExternalId }}
+prepareFunctionVersion: {{ prepareFunctionVersion }}
+launchFunctionExternalId: {{ launchFunctionExternalId }}
+launchFunctionVersion: {{ launchFunctionVersion }}
+finalizeFunctionExternalId: {{ finalizeFunctionExternalId }}
+finalizeFunctionVersion: {{ finalizeFunctionVersion }}
+promoteFunctionExternalId: {{ promoteFunctionExternalId }}
+promoteFunctionVersion: {{ promoteFunctionVersion }}
+
+# used in /workflows (single v1 version runs: prepare → launch → finalize → promote)
+workflowExternalId: {{ workflowExternalId }}
+workflowSchedule: {{ workflowSchedule }}
+
+# used in /auth
+groupSourceId: {{ groupSourceId }}

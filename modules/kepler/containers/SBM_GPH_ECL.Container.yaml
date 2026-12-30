@@ -1,0 +1,396 @@
+space: sp_dm_solution_kepler
+externalId: SBM_GPH_ECL
+name: SBM_GPH_ECL
+description: Stores SBM asset hierarchy, IFS to GPH mappings, and ECL classification fields
+usedFor: node
+properties:
+  asset:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Asset identifier or name
+    name: Asset
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  assetType:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Asset classification as header or tag
+    name: Asset Type (Header/Tag)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  parentHeader:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Parent header of the asset
+    name: Parent Header
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  parentTag:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Parent tag of the asset
+    name: Parent Tag
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS hierarchy level 2
+    name: IFS_L2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL2ObjectId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS level 2 object identifier
+    name: Object_ID (IFS_L2)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL3:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS hierarchy level 3
+    name: IFS_L3
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL3ObjectId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS level 3 object identifier
+    name: Object_ID (IFS_L3)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL4:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS hierarchy level 4
+    name: IFS_L4
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL4ObjectId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS level 4 object identifier
+    name: Object_ID (IFS_L4)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL5:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS hierarchy level 5
+    name: IFS_L5
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsL5ObjectId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS level 5 object identifier
+    name: Object_ID (IFS_L5)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsPlus1Level:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Additional IFS hierarchy level
+    name: IFS_+1 Level
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsPlus1ObjectId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Additional IFS hierarchy level object identifier
+    name: Object_ID (IFS_+1 Level)
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  gphL1ProcessUnit:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH level 1 process unit
+    name: GPH_L1Process Unit
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  puTypeId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH process unit type identifier
+    name: PU_TYPE_ID
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  gphL2System:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH level 2 system
+    name: GPH_L2System
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  sysTypeId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH system type identifier
+    name: SYS_TYPE_ID
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  gphL3Subsystem:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH level 3 subsystem
+    name: GPH_L3Subsystem
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  subTypeId:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: GPH subsystem type identifier
+    name: SUB_TYPE_ID
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  mappingStatus2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Mapping status for the IFS to GPH classification
+    name: Mapping Status 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  gphVersion:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Version of the GPH mapping
+    name: GPH Version
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsParentClass:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS parent class
+    name: IFS Parent Class
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  parentCode:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the parent class
+    name: Parent Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ifsChildClass:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: IFS child class
+    name: IFS Child Class
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  childCode:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the child class
+    name: Child Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclClass:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Equipment Class Library class
+    name: ECL Class
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclCode:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Equipment Class Library code
+    name: ECL Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclAttributePicklistName:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: ECL attribute picklist name
+    name: ECL Attribute Picklist Name
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclAttCode:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: ECL attribute code
+    name: ECL Att_Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclAttributePicklistValueName:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: ECL attribute picklist value name
+    name: ECL Attribute Picklist Value Name
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  attPickCode:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Attribute picklist code
+    name: AttPick_Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclMappingStatus2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Mapping status for the IFS to ECL classification
+    name: Mapping Status 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  eclVersion:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Version of the ECL mapping
+    name: ECL Version
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  assetDescription:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Description of the asset
+    name: Asset Description
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  assetCriticality:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Criticality classification of the asset
+    name: Criticality
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  make:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Asset manufacturer
+    name: Make
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  model:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Asset model
+    name: Model
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  status:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Status of the asset or mapping record
+    name: Status
+    type:
+      type: text
+      list: false
+      collation: ucs_basic

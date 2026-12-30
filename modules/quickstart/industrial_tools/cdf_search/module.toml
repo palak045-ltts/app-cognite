@@ -1,0 +1,5 @@
+[module]
+title = "Search configuration with location filter"
+
+[[extra_resources]]
+location = "quickstart/cdf_common/data_modeling/demo.Space.yaml"

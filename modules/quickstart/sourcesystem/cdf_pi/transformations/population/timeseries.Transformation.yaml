@@ -1,0 +1,14 @@
+externalId: {{ timeseriesTransformationExternalId }}
+dataSetExternalId: {{ dataset }}
+name: TimeSeries Transformations for {{ sourceName }}
+destination:
+  type: instances
+  dataModel:
+    space: {{ schemaSpace }}
+    externalId: {{ org_prefix_cap }}ProcessIndustries
+    destinationType: {{ org_prefix_cap }}TimeSeries
+    version: {{ datamodelVersion }}
+  instanceSpace: {{ instanceSpace }}
+conflictMode: upsert
+isPublic: true
+ignoreNullFields: true

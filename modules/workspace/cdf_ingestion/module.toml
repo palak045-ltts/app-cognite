@@ -1,0 +1,10 @@
+[module]
+title = "Workspace Ingestion Workflow"
+description = "Minimal ingestion workflow with root asset transformation as a starting point"
+is_selected_by_default = false
+
+[dependencies]
+modules = []
+
+[[extra_resources]]
+location = "workspace/cdf_common/data_sets/ingestion.DataSet.yaml"

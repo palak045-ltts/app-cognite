@@ -1,0 +1,24 @@
+externalId: tr-GphCairsAsset_populate
+dataSetExternalId: ds_CDF:EnergyComponents
+name: SURF - GPH CAIRS Asset - populate
+destination:
+  type: nodes
+  view:
+    space: sp_dm_surf_poc
+    externalId: GphCairsAsset
+    version: v1
+ignoreNullFields: true
+isPublic: true
+conflictMode: upsert
+
+# Specify credentials separately like this:
+# You can also use different credentials for running the transformations than the credentials you use to deploy.
+authentication:
+  clientId: {{cicd_clientId}}
+  clientSecret: {{cicd_clientSecret}}
+  tokenUri: {{cicd_tokenUri}}
+  # Optional: If idP requires providing the cicd_scopes
+  cdfProjectName: {{cdfProjectName}}
+  scopes: {{cicd_scopes}}
+  # Optional: If idP requires providing the cicd_audience
+  audience: {{cicd_audience}}

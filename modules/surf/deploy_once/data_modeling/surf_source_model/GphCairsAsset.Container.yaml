@@ -1,0 +1,11 @@
+space: sp_dm_surf_poc
+externalId: GphCairsAsset
+properties:
+  EquipmentTagSAP:
+    type:
+      list: false
+      collation: ucs_basic
+      type: text
+    immutable: false
+    nullable: true
+    autoIncrement: false

@@ -1,0 +1,239 @@
+space: sp_dm_solution_kepler
+externalId: SBM_ECL
+name: SBM_ECL
+description: Stores fields associated with mapping SBM Equipment Classes to XOM Equipment
+  Class Library
+usedFor: node
+properties:
+  ECL_Group_ID:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Used to enumerate the various groups of One to Many or Many to One
+      mappings
+    name: Duplicate Group ID
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Parent:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Parent Class
+    name: Parent
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Parent_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Two character code abbreviation for the Parent Class
+    name: Parent Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Child:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Child Class
+    name: Child
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Child_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Four character code abbreviation for the Child Class
+    name: Child Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L1:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Level 1 XOM ECL Class
+    name: ECL Level 1
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L1_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Level 1 XOM ECL Class
+    name: ECL Level 1 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Level 2 XOM ECL Class
+    name: ECL Level 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L2_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Level 2 XOM ECL Class
+    name: ECL Level 2 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L3:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Level 3 XOM ECL Class
+    name: ECL Level 3
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L3_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Level 3 XOM ECL Class
+    name: ECL Level 3 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L4:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Level 4 XOM ECL Class
+    name: ECL Level 4
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L4_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Level 4 XOM ECL Class
+    name: ECL Level 4 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L5:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the Level 5 XOM ECL Class
+    name: ECL Level 5
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_L5_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Level 5 XOM ECL Class
+    name: ECL Level 5 Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Attribute_Picklist:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Where a more granular source class is defined, the XOM ECL makes
+      this distinction using attributes from a picklist
+    name: Attribute Picklist
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Att_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the Attribute picklist value
+    name: Attribute Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Atttribute_Picklist_Value_Name:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Name of the value within a given attribute selection
+    name: Attribute Picklist Value Name
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  Att_Pick_Code:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Code of the values selected for a given attribute within XOM ECL
+    name: Attribute Picklist Code
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_MappingStatus1:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Declares whether there is a mapping or not
+    name: Mapping Status 1
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_MappingStatus2:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Type of mapping <Source to XOM ECL>
+    name: Mapping Status 2
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_MappingStatus3:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Type of mapping <XOM ECL to Source>
+    name: Mapping Status 3
+    type:
+      type: text
+      list: false
+      collation: ucs_basic
+  ECL_Version:
+    immutable: false
+    nullable: true
+    autoIncrement: false
+    description: Version of XOM ECL used in the mapping
+    name: ECL Version
+    type:
+      type: text
+      list: false
+      collation: ucs_basic

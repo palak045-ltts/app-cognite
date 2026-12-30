@@ -1,0 +1,31 @@
+# Default configuration for Open Industrial Data Sync Module
+# This module synchronizes time series data from Open Industrial Data (publicdata)
+# to simulate real-time streaming data in your target CDF project
+
+# ============================================================================
+# Module Resources
+# ============================================================================
+
+# Dataset for organizing OID sync resources
+oidDatasetExternalId: ds_oid_sync
+
+# Target space for writing time series data
+instanceSpace: <insert>  # e.g., springfield_instances
+
+# Authentication - Group definition
+groupSourceId: <insert>  # Azure AD group source ID
+
+# Function authentication (for scheduled execution)
+functionClientId: ${IDP_CLIENT_ID}
+functionClientSecret: ${IDP_CLIENT_SECRET}
+
+# Extraction pipeline external ID
+extractionPipelineExternalId: qs_ep_oid_sync
+
+# Function external ID
+functionExternalId: qs_fn_oid_sync
+
+# Function schedule (runs every 10 minutes by default)
+scheduleExternalId: qs_schedule_oid_sync
+scheduleCronExpression: "*/10 * * * *"
+

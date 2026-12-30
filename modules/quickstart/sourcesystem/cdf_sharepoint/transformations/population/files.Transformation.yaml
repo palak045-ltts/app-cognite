@@ -1,0 +1,13 @@
+externalId: {{ fileTransformationExternalId }}
+dataSetExternalId: {{ dataset }}
+name: File Transformations for {{ sourceName }}
+destination:
+  type: nodes
+  view:
+    space: {{ schemaSpace }}
+    externalId: {{ org_prefix_cap }}File
+    version: {{ datamodelVersion }}
+  instanceSpace: {{ instanceSpace }}
+ignoreNullFields: true
+isPublic: true
+conflictMode: upsert

@@ -1,0 +1,3 @@
+space: {{ schemaSpace }}
+name: '{{ org_prefix_cap }} Schema Space'
+description: This space contains the data model schema for {{ org_prefix_cap }}

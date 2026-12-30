@@ -1,0 +1,15 @@
+externalId: {{ maintenanceOrderTransformationExternalId }}
+dataSetExternalId: {{ dataset }}
+name: Maintenance Order Transformations for {{ sourceName }}
+destination:
+  type: instances
+  dataModel:
+    space: {{ schemaSpace }}
+    externalId: {{ org_prefix_cap }}ProcessIndustries
+    destinationType: {{ org_prefix_cap }}MaintenanceOrder
+    version: {{ datamodelVersion }}
+  instanceSpace: {{ instanceSpace }}
+ignoreNullFields: true
+isPublic: true
+conflictMode: upsert
+

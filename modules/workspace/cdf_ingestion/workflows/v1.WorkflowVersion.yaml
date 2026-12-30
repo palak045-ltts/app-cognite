@@ -1,0 +1,12 @@
+workflowExternalId: {{ workflow }}
+version: 'v1'
+workflowDefinition:
+  tasks:
+    # Root asset transformation - starting point for your data model population
+    - externalId: {{ rootAssetTransformation }}
+      type: transformation
+      parameters:
+        transformation:
+          externalId: {{ rootAssetTransformation }}
+          concurrencyPolicy: fail
+      onFailure: abortWorkflow

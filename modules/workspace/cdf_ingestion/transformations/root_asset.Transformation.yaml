@@ -1,0 +1,13 @@
+externalId: {{ rootAssetTransformation }}
+dataSetExternalId: {{ dataset }}
+name: Root Asset Population for {{ org_prefix_cap }}
+destination:
+  type: nodes
+  view:
+    space: {{ schemaSpace }}
+    externalId: {{ org_prefix_cap }}Asset
+    version: {{ datamodelVersion }}
+  instanceSpace: {{ instanceSpace }}
+ignoreNullFields: true
+isPublic: true
+conflictMode: upsert

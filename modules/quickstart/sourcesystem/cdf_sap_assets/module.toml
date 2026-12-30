@@ -1,0 +1,24 @@
+[module]
+title = "SAP Source System Asset/Equipment Metadata"
+
+[dependencies]
+modules = []
+
+[[data]]
+repoType = "http"
+repo = "https://apps-cdn.cogniteapp.com/toolkit"
+source = "publicdata/assets.Table.csv"
+destination = "raw/dump.Table.csv"
+
+
+[[extra_resources]]
+location = "quickstart/cdf_common/data_sets/demo.DataSet.yaml"
+
+[[extra_resources]]
+location = "quickstart/cdf_common/data_modeling/demo.Space.yaml"
+
+[[extra_resources]]
+location = "quickstart/cdf_common/raw/source.DataBase.yaml"
+
+[[extra_resources]]
+location = "quickstart/models/cdf_process_industry_extension/data_modeling"

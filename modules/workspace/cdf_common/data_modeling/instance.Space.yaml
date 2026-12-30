@@ -1,0 +1,3 @@
+space: '{{ instanceSpace }}'
+name: '{{ org_prefix_cap }} Instance Space'
+description: This space contains data instances for {{ org_prefix_cap }}
